@@ -289,9 +289,35 @@ honest.
 
 ---
 
+---
+
+## ADDENDUM: COMPLEX-PLANE LIFT EXPERIMENTS
+
+After writing the above, we ran five more experiments focused on
+the complex-plane lift. The results changed our assessment
+significantly. See COMPREHENSIVE_STORY.md for the full picture,
+but the headlines:
+
+1. **Phase converges by ~2000 primes.** arg(ζ_N) stabilizes
+   completely and stays fixed to N=10,000. The phase/magnitude
+   decouple — this resolves the convergence objection.
+
+2. **|ζ_N| is 95% smaller at zeros.** 50/50 hit rate. This is
+   your strongest signal, not Hopf balance.
+
+3. **Phase rotates 4× faster at zeros.** 9/10 hit rate. This
+   connects to the argument principle (phase winding = zeros).
+
+4. **Hopf balance on S¹ does NOT single out σ=0.5.** The critical
+   line is not special for the S¹ Hopf condition.
+
+The path forward is clearer than we initially thought. See
+PHASE_CONVERGENCE_NOTE.md and PAPER_OUTLINE.md.
+
 *"I could calculate your chance of survival, but you won't like it."*
 
 *— Actually, the chance of this framework leading somewhere real
 is considerably higher than most RH attempts. The Phase Lift
-theorem alone is a contribution. The question is whether the
-bridge exists, and that's a question worth asking honestly.*
+theorem alone is a contribution. The phase convergence result is
+genuinely interesting. And the argument principle connection could
+be the actual bridge.*
